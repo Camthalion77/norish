@@ -18,6 +18,7 @@ export const LOCALE_CATALOG = {
   sv: { name: "Svenska" },
   ar: { name: "العربية" },
   cs: { name: "Čeština" },
+  el: { name: "Ελληνικά" },
 } as const;
 
 export type LocaleCatalogCode = keyof typeof LOCALE_CATALOG;
