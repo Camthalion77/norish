@@ -7,7 +7,8 @@
  * 2. the icon Norish ships for its Open Food Facts entry;
  * 3. its nearest Parent Ingredient's own or shipped icon, so a red onion
  *    shows the onion;
- * 4. none, and the page shows a muted placeholder.
+ * 4. a shipped illustration for an exactly recognised Greek name;
+ * 5. none, and the page shows a muted placeholder.
  *
  * The walk up the tree is the third reader of Parent Ingredients beside
  * Aisles and Pantry coverage (ADR-0037). The vague groups at the top of the
@@ -25,6 +26,8 @@ import {
   iconAddress,
   iconSetDir,
 } from "@norish/shared-server/media/ingredient-icon";
+
+import { greekIconOffId } from "./greek-icon-names";
 
 /**
  * The icons Norish ships: one per seeded food's Open Food Facts entry, and
@@ -69,7 +72,7 @@ export interface IngredientIcon {
   own: boolean;
 }
 
-/** The icon file a food shows: its own, its shipped one, or its nearest ancestor's. */
+/** The icon file a food shows, with a Greek name fallback only when the tree has none. */
 export function chooseIcon(
   id: string,
   nodes: ReadonlyMap<string, IconNode>,
@@ -84,7 +87,12 @@ export function chooseIcon(
     node = node.parentId ? nodes.get(node.parentId) : undefined;
   }
 
-  return null;
+  // Do not change any existing own, shipped, or inherited icon. The fallback
+  // is display-only, including for previously minted household ingredients.
+  const food = nodes.get(id);
+  const greekOffId = food && greekIconOffId(food.name);
+
+  return greekOffId ? (set.icons[greekOffId] ?? null) : null;
 }
 
 /** What each of these Ingredients shows, by id; an Ingredient that is gone shows none. */

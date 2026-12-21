@@ -29,6 +29,12 @@ or spoonful. Corrections are scoped to your household.
 Select the ingredient's icon to **Upload a picture**, **Generate with AI**, or
 **Remove icon**. Prefer not to see icons, hide them via the **Hidden items** in your account settings.
 
+When an ingredient has no icon of its own, no shipped icon for its catalogue
+entry and no inherited icon, common Greek names (such as `καρότο τριμμένο` or
+`κ.σ. ελαιόλαδο`) can use a matching shipped illustration. This does not merge
+ingredients or change their names, nutrition, or quantities. Existing icons
+take precedence.
+
 ## Review AI changes {#ai-cleanup}
 
 If your administrator has enabled [AI cleanup](/configuration/ai-provider#ingredient-catalogue),

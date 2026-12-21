@@ -1,8 +1,8 @@
-name: Greek Docker image
+name: Greek ingredient icons Docker image
 
 on:
   push:
-    branches: [greek-localization]
+    branches: [greek-ingredient-icons]
   workflow_dispatch:
 
 permissions:
@@ -44,8 +44,8 @@ jobs:
           platforms: linux/amd64
           push: true
           tags: |
-            ghcr.io/camthalion77/norish:greek-test
-            ghcr.io/camthalion77/norish:greek-${{ github.sha }}
+            ghcr.io/camthalion77/norish:greek-icons-test
+            ghcr.io/camthalion77/norish:greek-icons-${{ github.sha }}
           labels: org.opencontainers.image.source=https://github.com/Camthalion77/norish
           cache-from: type=gha,scope=greek-amd64
           cache-to: type=gha,scope=greek-amd64,mode=min
