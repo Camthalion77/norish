@@ -1,0 +1,84 @@
+{
+  "page": {
+    "title": "Ημερολόγιο"
+  },
+  "mobile": {
+    "today": "Σήμερα",
+    "scrollToToday": "Μετάβαση στο σήμερα",
+    "planRecipe": "Προγραμματισμός συνταγής"
+  },
+  "today": {
+    "openRecipe": "Άνοιγμα συνταγής",
+    "move": "Μετακίνηση…",
+    "removeMessage": "Το «{name}» αφαιρείται από το γεύμα {slot} της ημέρας {day}.",
+    "moveTitle": "Μετακίνηση"
+  },
+  "editNote": {
+    "title": "Επεξεργασία σημείωσης",
+    "noteLabel": "Σημείωση",
+    "notePlaceholder": "Γράψτε μια σημείωση…"
+  },
+  "weekdays": {
+    "mon": "Δευ",
+    "tue": "Τρι",
+    "wed": "Τετ",
+    "thu": "Πέμ",
+    "fri": "Παρ",
+    "sat": "Σάβ",
+    "sun": "Κυρ"
+  },
+  "timeline": {
+    "noItems": "Δεν έχει προγραμματιστεί τίποτα",
+    "goToRecipe": "Μετάβαση στη συνταγή",
+    "addItem": "Προσθήκη στοιχείου",
+    "untitled": "Χωρίς τίτλο",
+    "serving": "μερίδα",
+    "servings": "μερίδες",
+    "noImage": "Χωρίς εικόνα",
+    "recipe": "Συνταγή",
+    "note": "Σημείωση"
+  },
+  "editPlannedRecipe": {
+    "title": "Επεξεργασία προγραμματισμένης συνταγής",
+    "date": "Ημερομηνία",
+    "slot": "Γεύμα"
+  },
+  "panel": {
+    "addToCalendar": "Προσθήκη στο ημερολόγιο",
+    "addRecipe": "Προσθήκη συνταγής",
+    "noDaysAvailable": "Δεν υπάρχουν διαθέσιμες ημέρες.",
+    "searchPlaceholder": "Αναζήτηση συνταγών ή προσθήκη σημειώσεων…",
+    "addNote": "Προσθήκη σημείωσης: {input}",
+    "randomRecipe": "Τυχαία συνταγή",
+    "noRecipesFound": "Δεν βρέθηκαν συνταγές.",
+    "failedToLoadRecipes": "Αποτυχία φόρτωσης συνταγών.",
+    "searchOrAddNote": "Αναζήτηση συνταγών ή προσθήκη σημείωσης",
+    "random": "Τυχαία συνταγή",
+    "planThisRecipe": "Προγραμματισμός αυτής της συνταγής",
+    "planOnDay": "Προγραμματισμός του «{name}» για {day}",
+    "addToDay": "Προσθήκη για {day}"
+  },
+  "caldav": {
+    "syncStarted": "Ο συγχρονισμός CalDAV ξεκίνησε",
+    "syncStartedDescription": "Στοιχεία προς συγχρονισμό: {queued}",
+    "syncStartedWithFailures": "Στοιχεία προς συγχρονισμό: {queued}. Αποτυχία προσθήκης στην ουρά: {failed}",
+    "configSaved": "Οι ρυθμίσεις αποθηκεύτηκαν",
+    "configSavedDescription": "Οι ρυθμίσεις CalDAV αποθηκεύτηκαν.",
+    "configDeleted": "Οι ρυθμίσεις διαγράφηκαν",
+    "configDeletedDescription": "Οι ρυθμίσεις CalDAV αφαιρέθηκαν.",
+    "retryStarted": "Ο συγχρονισμός ξεκίνησε",
+    "retryStartedDescription": "Νέα προσπάθεια για εκκρεμή και αποτυχημένα στοιχεία…"
+  },
+  "widgets": {
+    "nothingPlanned": "Δεν έχει προγραμματιστεί τίποτα",
+    "signIn": "Ανοίξτε το Norish για σύνδεση",
+    "open": "Άνοιγμα Norish",
+    "more": "+{count} ακόμη"
+  },
+  "plans": {
+    "label": "Πρόγραμμα",
+    "both": "Και τα δύο προγράμματα",
+    "all": "Όλα τα προγράμματα",
+    "withHousehold": "Εσείς και {name}"
+  }
+}

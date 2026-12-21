@@ -72,6 +72,10 @@
       {
         "locale": "cs",
         "name": "cl"
+      },
+      {
+        "locale": "el",
+        "name": "cl"
       }
     ],
     "plural": [
@@ -146,6 +150,10 @@
       {
         "locale": "cs",
         "name": "centilitrů"
+      },
+      {
+        "locale": "el",
+        "name": "εκατοστόλιτρα"
       }
     ],
     "alternates": [
@@ -176,7 +184,8 @@
       "سنتيلتر",
       "سل",
       "centilitr",
-      "centilitry"
+      "centilitry",
+      "εκατοστόλιτρο"
     ]
   },
   "deciliter": {
@@ -252,6 +261,10 @@
       {
         "locale": "cs",
         "name": "dl"
+      },
+      {
+        "locale": "el",
+        "name": "dl"
       }
     ],
     "plural": [
@@ -326,6 +339,10 @@
       {
         "locale": "cs",
         "name": "decilitrů"
+      },
+      {
+        "locale": "el",
+        "name": "δεκατόλιτρα"
       }
     ],
     "alternates": [
@@ -360,7 +377,8 @@
       "دسل",
       "decilitr",
       "decilitry",
-      "deci"
+      "deci",
+      "δεκατόλιτρο"
     ]
   },
   "gram": {
@@ -436,6 +454,10 @@
       {
         "locale": "cs",
         "name": "g"
+      },
+      {
+        "locale": "el",
+        "name": "γρ."
       }
     ],
     "plural": [
@@ -510,6 +532,10 @@
       {
         "locale": "cs",
         "name": "gramů"
+      },
+      {
+        "locale": "el",
+        "name": "γραμμάρια"
       }
     ],
     "alternates": [
@@ -549,7 +575,10 @@
       "غرامات",
       "جرام",
       "جم",
-      "غم"
+      "غم",
+      "γραμμάριο",
+      "γραμμ.",
+      "γρ"
     ]
   },
   "kilogram": {
@@ -625,6 +654,10 @@
       {
         "locale": "cs",
         "name": "kg"
+      },
+      {
+        "locale": "el",
+        "name": "κιλά"
       }
     ],
     "plural": [
@@ -699,6 +732,10 @@
       {
         "locale": "cs",
         "name": "kilogramů"
+      },
+      {
+        "locale": "el",
+        "name": "κιλά"
       }
     ],
     "alternates": [
@@ -748,7 +785,10 @@
       "كيلوجرام",
       "كجم",
       "كلغ",
-      "kila"
+      "kila",
+      "κιλό",
+      "κιλόγραμμα",
+      "κιλογράμματα"
     ]
   },
   "milligram": {
@@ -824,6 +864,10 @@
       {
         "locale": "cs",
         "name": "mg"
+      },
+      {
+        "locale": "el",
+        "name": "mg"
       }
     ],
     "plural": [
@@ -898,6 +942,10 @@
       {
         "locale": "cs",
         "name": "miligramů"
+      },
+      {
+        "locale": "el",
+        "name": "χιλιοστόγραμμα"
       }
     ],
     "alternates": [
@@ -939,7 +987,8 @@
       "ملليغرامات",
       "ملليجرام",
       "مجم",
-      "miligramů"
+      "miligramů",
+      "χιλιοστόγραμμο"
     ]
   },
   "teaspoon": {
@@ -1015,6 +1064,10 @@
       {
         "locale": "cs",
         "name": "lžička"
+      },
+      {
+        "locale": "el",
+        "name": "κ.γ."
       }
     ],
     "plural": [
@@ -1089,6 +1142,10 @@
       {
         "locale": "cs",
         "name": "lžičky"
+      },
+      {
+        "locale": "el",
+        "name": "κουταλάκια του γλυκού"
       }
     ],
     "alternates": [
@@ -1178,7 +1235,11 @@
       "čajové lžičky",
       "čajových lžiček",
       "čl",
-      "č. l."
+      "č. l.",
+      "κουταλάκι του γλυκού",
+      "κουταλάκι",
+      "κουταλάκια",
+      "κ.γ"
     ]
   },
   "tablespoon": {
@@ -1254,6 +1315,10 @@
       {
         "locale": "cs",
         "name": "lžíce"
+      },
+      {
+        "locale": "el",
+        "name": "κ.σ."
       }
     ],
     "plural": [
@@ -1328,6 +1393,10 @@
       {
         "locale": "cs",
         "name": "lžíce"
+      },
+      {
+        "locale": "el",
+        "name": "κουταλιές της σούπας"
       }
     ],
     "alternates": [
@@ -1417,7 +1486,9 @@
       "polévkové lžíce",
       "polévkových lžic",
       "pl",
-      "p. l."
+      "p. l.",
+      "κουταλιά της σούπας",
+      "κ.σ"
     ]
   },
   "knife_tip": {
@@ -1493,6 +1564,10 @@
       {
         "locale": "cs",
         "name": "špička nože"
+      },
+      {
+        "locale": "el",
+        "name": "μύτη μαχαιριού"
       }
     ],
     "plural": [
@@ -1567,6 +1642,10 @@
       {
         "locale": "cs",
         "name": "špičky nože"
+      },
+      {
+        "locale": "el",
+        "name": "μύτες μαχαιριού"
       }
     ],
     "alternates": [
@@ -1682,6 +1761,10 @@
       {
         "locale": "cs",
         "name": "špetka"
+      },
+      {
+        "locale": "el",
+        "name": "πρέζα"
       }
     ],
     "plural": [
@@ -1756,6 +1839,10 @@
       {
         "locale": "cs",
         "name": "špetky"
+      },
+      {
+        "locale": "el",
+        "name": "πρέζες"
       }
     ],
     "alternates": [
@@ -1883,6 +1970,10 @@
       {
         "locale": "cs",
         "name": "ks"
+      },
+      {
+        "locale": "el",
+        "name": "τεμ."
       }
     ],
     "plural": [
@@ -1957,6 +2048,10 @@
       {
         "locale": "cs",
         "name": "kusů"
+      },
+      {
+        "locale": "el",
+        "name": "τεμάχια"
       }
     ],
     "alternates": [
@@ -2026,7 +2121,9 @@
       "حبتان",
       "حبتين",
       "kus",
-      "kusy"
+      "kusy",
+      "τεμάχιο",
+      "τεμ"
     ]
   },
   "clove": {
@@ -2102,6 +2199,10 @@
       {
         "locale": "cs",
         "name": "stroužek"
+      },
+      {
+        "locale": "el",
+        "name": "σκελίδα"
       }
     ],
     "plural": [
@@ -2176,6 +2277,10 @@
       {
         "locale": "cs",
         "name": "stroužky"
+      },
+      {
+        "locale": "el",
+        "name": "σκελίδες"
       }
     ],
     "alternates": [
@@ -2293,6 +2398,10 @@
       {
         "locale": "cs",
         "name": "list"
+      },
+      {
+        "locale": "el",
+        "name": "φύλλο"
       }
     ],
     "plural": [
@@ -2367,6 +2476,10 @@
       {
         "locale": "cs",
         "name": "listy"
+      },
+      {
+        "locale": "el",
+        "name": "φύλλα"
       }
     ],
     "alternates": [
@@ -2484,6 +2597,10 @@
       {
         "locale": "cs",
         "name": "snítka"
+      },
+      {
+        "locale": "el",
+        "name": "κλωνάρι"
       }
     ],
     "plural": [
@@ -2558,6 +2675,10 @@
       {
         "locale": "cs",
         "name": "snítky"
+      },
+      {
+        "locale": "el",
+        "name": "κλωνάρια"
       }
     ],
     "alternates": [
@@ -2682,6 +2803,10 @@
       {
         "locale": "cs",
         "name": "svazek"
+      },
+      {
+        "locale": "el",
+        "name": "ματσάκι"
       }
     ],
     "plural": [
@@ -2756,6 +2881,10 @@
       {
         "locale": "cs",
         "name": "svazky"
+      },
+      {
+        "locale": "el",
+        "name": "ματσάκια"
       }
     ],
     "alternates": [
@@ -2805,7 +2934,9 @@
       "باقة",
       "حزمة",
       "svazků",
-      "svazeček"
+      "svazeček",
+      "μάτσο",
+      "μάτσα"
     ]
   },
   "stalk": {
@@ -2881,6 +3012,10 @@
       {
         "locale": "cs",
         "name": "stonek"
+      },
+      {
+        "locale": "el",
+        "name": "κοτσάνι"
       }
     ],
     "plural": [
@@ -2955,6 +3090,10 @@
       {
         "locale": "cs",
         "name": "stonky"
+      },
+      {
+        "locale": "el",
+        "name": "κοτσάνια"
       }
     ],
     "alternates": [
@@ -3069,6 +3208,10 @@
       {
         "locale": "cs",
         "name": "balení"
+      },
+      {
+        "locale": "el",
+        "name": "πακέτο"
       }
     ],
     "plural": [
@@ -3143,6 +3286,10 @@
       {
         "locale": "cs",
         "name": "balení"
+      },
+      {
+        "locale": "el",
+        "name": "πακέτα"
       }
     ],
     "alternates": [
@@ -3279,6 +3426,10 @@
       {
         "locale": "cs",
         "name": "plechovka"
+      },
+      {
+        "locale": "el",
+        "name": "κονσέρβα"
       }
     ],
     "plural": [
@@ -3353,6 +3504,10 @@
       {
         "locale": "cs",
         "name": "plechovky"
+      },
+      {
+        "locale": "el",
+        "name": "κονσέρβες"
       }
     ],
     "alternates": [
@@ -3484,6 +3639,10 @@
       {
         "locale": "cs",
         "name": "sklenička"
+      },
+      {
+        "locale": "el",
+        "name": "βάζο"
       }
     ],
     "plural": [
@@ -3558,6 +3717,10 @@
       {
         "locale": "cs",
         "name": "skleničky"
+      },
+      {
+        "locale": "el",
+        "name": "βάζα"
       }
     ],
     "alternates": [
@@ -3606,7 +3769,9 @@
       "قطرميز",
       "skleničku",
       "skleniček",
-      "zavařovací sklenice"
+      "zavařovací sklenice",
+      "βαζάκι",
+      "βαζάκια"
     ]
   },
   "bottle": {
@@ -3682,6 +3847,10 @@
       {
         "locale": "cs",
         "name": "láhev"
+      },
+      {
+        "locale": "el",
+        "name": "μπουκάλι"
       }
     ],
     "plural": [
@@ -3756,6 +3925,10 @@
       {
         "locale": "cs",
         "name": "láhve"
+      },
+      {
+        "locale": "el",
+        "name": "μπουκάλια"
       }
     ],
     "alternates": [
@@ -3878,6 +4051,10 @@
       {
         "locale": "cs",
         "name": "sáček"
+      },
+      {
+        "locale": "el",
+        "name": "σακούλα"
       }
     ],
     "plural": [
@@ -3952,6 +4129,10 @@
       {
         "locale": "cs",
         "name": "sáčky"
+      },
+      {
+        "locale": "el",
+        "name": "σακούλες"
       }
     ],
     "alternates": [
@@ -3997,7 +4178,9 @@
       "sáčků",
       "pytlík",
       "pytlíky",
-      "pytlíků"
+      "pytlíků",
+      "σακουλάκι",
+      "σακουλάκια"
     ]
   },
   "box": {
@@ -4073,6 +4256,10 @@
       {
         "locale": "cs",
         "name": "krabice"
+      },
+      {
+        "locale": "el",
+        "name": "κουτί"
       }
     ],
     "plural": [
@@ -4147,6 +4334,10 @@
       {
         "locale": "cs",
         "name": "krabice"
+      },
+      {
+        "locale": "el",
+        "name": "κουτιά"
       }
     ],
     "alternates": [
@@ -4263,6 +4454,10 @@
       {
         "locale": "cs",
         "name": "hrst"
+      },
+      {
+        "locale": "el",
+        "name": "χούφτα"
       }
     ],
     "plural": [
@@ -4337,6 +4532,10 @@
       {
         "locale": "cs",
         "name": "hrsti"
+      },
+      {
+        "locale": "el",
+        "name": "χούφτες"
       }
     ],
     "alternates": [
@@ -4459,6 +4658,10 @@
       {
         "locale": "cs",
         "name": "trocha"
+      },
+      {
+        "locale": "el",
+        "name": "λίγο"
       }
     ],
     "plural": [
@@ -4533,6 +4736,10 @@
       {
         "locale": "cs",
         "name": "trochy"
+      },
+      {
+        "locale": "el",
+        "name": "λίγες πιτσιλιές"
       }
     ],
     "alternates": [
@@ -4574,7 +4781,9 @@
       "skvättar",
       "دفقة",
       "دفقات",
-      "trochu"
+      "trochu",
+      "πιτσιλιά",
+      "πιτσιλιές"
     ]
   },
   "cup": {
@@ -4650,6 +4859,10 @@
       {
         "locale": "cs",
         "name": "hrnek"
+      },
+      {
+        "locale": "el",
+        "name": "φλ."
       }
     ],
     "plural": [
@@ -4724,6 +4937,10 @@
       {
         "locale": "cs",
         "name": "hrnky"
+      },
+      {
+        "locale": "el",
+        "name": "φλιτζάνια"
       }
     ],
     "alternates": [
@@ -4789,7 +5006,11 @@
       "šálek",
       "šálku",
       "šálky",
-      "šálků"
+      "šálků",
+      "φλιτζάνι",
+      "φλιτζ.",
+      "κούπα",
+      "κούπες"
     ]
   },
   "glass": {
@@ -4865,6 +5086,10 @@
       {
         "locale": "cs",
         "name": "sklenice"
+      },
+      {
+        "locale": "el",
+        "name": "ποτήρι"
       }
     ],
     "plural": [
@@ -4939,6 +5164,10 @@
       {
         "locale": "cs",
         "name": "sklenice"
+      },
+      {
+        "locale": "el",
+        "name": "ποτήρια"
       }
     ],
     "alternates": [
@@ -5054,6 +5283,10 @@
       {
         "locale": "cs",
         "name": "plátek"
+      },
+      {
+        "locale": "el",
+        "name": "φέτα"
       }
     ],
     "plural": [
@@ -5128,6 +5361,10 @@
       {
         "locale": "cs",
         "name": "plátky"
+      },
+      {
+        "locale": "el",
+        "name": "φέτες"
       }
     ],
     "alternates": [
@@ -5256,6 +5493,10 @@
       {
         "locale": "cs",
         "name": "proužek"
+      },
+      {
+        "locale": "el",
+        "name": "λωρίδα"
       }
     ],
     "plural": [
@@ -5330,6 +5571,10 @@
       {
         "locale": "cs",
         "name": "proužky"
+      },
+      {
+        "locale": "el",
+        "name": "λωρίδες"
       }
     ],
     "alternates": [
@@ -5440,6 +5685,10 @@
       {
         "locale": "cs",
         "name": "plát"
+      },
+      {
+        "locale": "el",
+        "name": "φύλλο ζύμης"
       }
     ],
     "plural": [
@@ -5514,6 +5763,10 @@
       {
         "locale": "cs",
         "name": "pláty"
+      },
+      {
+        "locale": "el",
+        "name": "φύλλα ζύμης"
       }
     ],
     "alternates": [
@@ -5623,6 +5876,10 @@
       {
         "locale": "cs",
         "name": "porce"
+      },
+      {
+        "locale": "el",
+        "name": "μερίδα"
       }
     ],
     "plural": [
@@ -5697,6 +5954,10 @@
       {
         "locale": "cs",
         "name": "porce"
+      },
+      {
+        "locale": "el",
+        "name": "μερίδες"
       }
     ],
     "alternates": [
@@ -5808,6 +6069,10 @@
       {
         "locale": "cs",
         "name": "kolečko"
+      },
+      {
+        "locale": "el",
+        "name": "ροδέλα"
       }
     ],
     "plural": [
@@ -5882,6 +6147,10 @@
       {
         "locale": "cs",
         "name": "kolečka"
+      },
+      {
+        "locale": "el",
+        "name": "ροδέλες"
       }
     ],
     "alternates": [
@@ -5994,6 +6263,10 @@
       {
         "locale": "cs",
         "name": "kroužek"
+      },
+      {
+        "locale": "el",
+        "name": "δαχτυλίδι"
       }
     ],
     "plural": [
@@ -6068,6 +6341,10 @@
       {
         "locale": "cs",
         "name": "kroužky"
+      },
+      {
+        "locale": "el",
+        "name": "δαχτυλίδια"
       }
     ],
     "alternates": [
@@ -6178,6 +6455,10 @@
       {
         "locale": "cs",
         "name": "kulička"
+      },
+      {
+        "locale": "el",
+        "name": "μπαλάκι"
       }
     ],
     "plural": [
@@ -6252,6 +6533,10 @@
       {
         "locale": "cs",
         "name": "kuličky"
+      },
+      {
+        "locale": "el",
+        "name": "μπαλάκια"
       }
     ],
     "alternates": [
@@ -6362,6 +6647,10 @@
       {
         "locale": "cs",
         "name": "stříknutí"
+      },
+      {
+        "locale": "el",
+        "name": "σταλιά"
       }
     ],
     "plural": [
@@ -6436,6 +6725,10 @@
       {
         "locale": "cs",
         "name": "stříknutí"
+      },
+      {
+        "locale": "el",
+        "name": "σταλιές"
       }
     ],
     "alternates": [
@@ -6543,6 +6836,10 @@
       {
         "locale": "cs",
         "name": "tenký pramínek"
+      },
+      {
+        "locale": "el",
+        "name": "λίγες σταγόνες"
       }
     ],
     "plural": [
@@ -6617,6 +6914,10 @@
       {
         "locale": "cs",
         "name": "tenké pramínky"
+      },
+      {
+        "locale": "el",
+        "name": "λίγες σταγόνες"
       }
     ],
     "alternates": [
@@ -6727,6 +7028,10 @@
       {
         "locale": "cs",
         "name": "odměrka"
+      },
+      {
+        "locale": "el",
+        "name": "μπάλα"
       }
     ],
     "plural": [
@@ -6801,6 +7106,10 @@
       {
         "locale": "cs",
         "name": "odměrky"
+      },
+      {
+        "locale": "el",
+        "name": "μπάλες"
       }
     ],
     "alternates": [
@@ -6913,6 +7222,10 @@
       {
         "locale": "cs",
         "name": "tyčinka"
+      },
+      {
+        "locale": "el",
+        "name": "ξυλάκι"
       }
     ],
     "plural": [
@@ -6987,6 +7300,10 @@
       {
         "locale": "cs",
         "name": "tyčinky"
+      },
+      {
+        "locale": "el",
+        "name": "ξυλάκια"
       }
     ],
     "alternates": [
@@ -7099,6 +7416,10 @@
       {
         "locale": "cs",
         "name": "vanička"
+      },
+      {
+        "locale": "el",
+        "name": "δοχείο"
       }
     ],
     "plural": [
@@ -7173,6 +7494,10 @@
       {
         "locale": "cs",
         "name": "vaničky"
+      },
+      {
+        "locale": "el",
+        "name": "δοχεία"
       }
     ],
     "alternates": [
@@ -7285,6 +7610,10 @@
       {
         "locale": "cs",
         "name": "víčko"
+      },
+      {
+        "locale": "el",
+        "name": "καπάκι"
       }
     ],
     "plural": [
@@ -7359,6 +7688,10 @@
       {
         "locale": "cs",
         "name": "víčka"
+      },
+      {
+        "locale": "el",
+        "name": "καπάκια"
       }
     ],
     "alternates": [
@@ -7469,6 +7802,10 @@
       {
         "locale": "cs",
         "name": "kapsička"
+      },
+      {
+        "locale": "el",
+        "name": "φακελάκι"
       }
     ],
     "plural": [
@@ -7543,6 +7880,10 @@
       {
         "locale": "cs",
         "name": "kapsičky"
+      },
+      {
+        "locale": "el",
+        "name": "φακελάκια"
       }
     ],
     "alternates": [
@@ -7655,6 +7996,10 @@
       {
         "locale": "cs",
         "name": "rukávec"
+      },
+      {
+        "locale": "el",
+        "name": "σωληνάριο"
       }
     ],
     "plural": [
@@ -7729,6 +8074,10 @@
       {
         "locale": "cs",
         "name": "rukávce"
+      },
+      {
+        "locale": "el",
+        "name": "σωληνάρια"
       }
     ],
     "alternates": [
@@ -7834,6 +8183,10 @@
       {
         "locale": "cs",
         "name": "role"
+      },
+      {
+        "locale": "el",
+        "name": "ρολό"
       }
     ],
     "plural": [
@@ -7908,6 +8261,10 @@
       {
         "locale": "cs",
         "name": "role"
+      },
+      {
+        "locale": "el",
+        "name": "ρολά"
       }
     ],
     "alternates": [
@@ -8021,6 +8378,10 @@
       {
         "locale": "cs",
         "name": "klas"
+      },
+      {
+        "locale": "el",
+        "name": "στάχυ"
       }
     ],
     "plural": [
@@ -8095,6 +8456,10 @@
       {
         "locale": "cs",
         "name": "klasy"
+      },
+      {
+        "locale": "el",
+        "name": "στάχυα"
       }
     ],
     "alternates": [
@@ -8208,6 +8573,10 @@
       {
         "locale": "cs",
         "name": "měsíček"
+      },
+      {
+        "locale": "el",
+        "name": "σφήνα"
       }
     ],
     "plural": [
@@ -8282,6 +8651,10 @@
       {
         "locale": "cs",
         "name": "měsíčky"
+      },
+      {
+        "locale": "el",
+        "name": "σφήνες"
       }
     ],
     "alternates": [
@@ -8388,6 +8761,10 @@
       {
         "locale": "cs",
         "name": "kousek"
+      },
+      {
+        "locale": "el",
+        "name": "κομμάτι"
       }
     ],
     "plural": [
@@ -8462,6 +8839,10 @@
       {
         "locale": "cs",
         "name": "kousky"
+      },
+      {
+        "locale": "el",
+        "name": "κομμάτια"
       }
     ],
     "alternates": [
@@ -8574,6 +8955,10 @@
       {
         "locale": "cs",
         "name": "kostka"
+      },
+      {
+        "locale": "el",
+        "name": "κύβος"
       }
     ],
     "plural": [
@@ -8648,6 +9033,10 @@
       {
         "locale": "cs",
         "name": "kostky"
+      },
+      {
+        "locale": "el",
+        "name": "κύβοι"
       }
     ],
     "alternates": [
@@ -8758,6 +9147,10 @@
       {
         "locale": "cs",
         "name": "filet"
+      },
+      {
+        "locale": "el",
+        "name": "φιλέτο"
       }
     ],
     "plural": [
@@ -8832,6 +9225,10 @@
       {
         "locale": "cs",
         "name": "filety"
+      },
+      {
+        "locale": "el",
+        "name": "φιλέτα"
       }
     ],
     "alternates": [
@@ -8934,6 +9331,10 @@
       {
         "locale": "cs",
         "name": "vrchovatá lžíce"
+      },
+      {
+        "locale": "el",
+        "name": "γεμάτη κ.σ."
       }
     ],
     "plural": [
@@ -9008,6 +9409,10 @@
       {
         "locale": "cs",
         "name": "vrchovaté lžíce"
+      },
+      {
+        "locale": "el",
+        "name": "γεμάτες κουταλιές της σούπας"
       }
     ],
     "alternates": [
@@ -9076,7 +9481,8 @@
       "ملعقة كبيرة مكوّمة",
       "vrchovatých lžic",
       "vrchovatá polévková lžíce",
-      "vrchovaté polévkové lžíce"
+      "vrchovaté polévkové lžíce",
+      "γεμάτη κουταλιά της σούπας"
     ]
   },
   "scant_tablespoon": {
@@ -9152,6 +9558,10 @@
       {
         "locale": "cs",
         "name": "necelá lžíce"
+      },
+      {
+        "locale": "el",
+        "name": "κοφτή κ.σ."
       }
     ],
     "plural": [
@@ -9226,6 +9636,10 @@
       {
         "locale": "cs",
         "name": "necelé lžíce"
+      },
+      {
+        "locale": "el",
+        "name": "κοφτές κουταλιές της σούπας"
       }
     ],
     "alternates": [
@@ -9283,7 +9697,8 @@
       "ملعقة كبيرة ناقصة",
       "necelých lžic",
       "necelá polévková lžíce",
-      "necelé polévkové lžíce"
+      "necelé polévkové lžíce",
+      "κοφτή κουταλιά της σούπας"
     ]
   },
   "generous_pinch": {
@@ -9359,6 +9774,10 @@
       {
         "locale": "cs",
         "name": "pořádná špetka"
+      },
+      {
+        "locale": "el",
+        "name": "μεγάλη πρέζα"
       }
     ],
     "plural": [
@@ -9433,6 +9852,10 @@
       {
         "locale": "cs",
         "name": "pořádné špetky"
+      },
+      {
+        "locale": "el",
+        "name": "μεγάλες πρέζες"
       }
     ],
     "alternates": [
@@ -9554,6 +9977,10 @@
       {
         "locale": "cs",
         "name": "pořádná trocha"
+      },
+      {
+        "locale": "el",
+        "name": "μεγάλη πιτσιλιά"
       }
     ],
     "plural": [
@@ -9628,6 +10055,10 @@
       {
         "locale": "cs",
         "name": "pořádné trochy"
+      },
+      {
+        "locale": "el",
+        "name": "μεγάλες πιτσιλιές"
       }
     ],
     "alternates": [
@@ -9737,6 +10168,10 @@
       {
         "locale": "cs",
         "name": "tucet"
+      },
+      {
+        "locale": "el",
+        "name": "δωδεκάδα"
       }
     ],
     "plural": [
@@ -9811,6 +10246,10 @@
       {
         "locale": "cs",
         "name": "tucty"
+      },
+      {
+        "locale": "el",
+        "name": "δωδεκάδες"
       }
     ],
     "alternates": [
@@ -9917,6 +10356,10 @@
       {
         "locale": "cs",
         "name": "malinko"
+      },
+      {
+        "locale": "el",
+        "name": "μικρή πιτσιλιά"
       }
     ],
     "plural": [
@@ -9991,6 +10434,10 @@
       {
         "locale": "cs",
         "name": "malinko"
+      },
+      {
+        "locale": "el",
+        "name": "μικρές πιτσιλιές"
       }
     ],
     "alternates": [
@@ -10099,6 +10546,10 @@
       {
         "locale": "cs",
         "name": "palička"
+      },
+      {
+        "locale": "el",
+        "name": "βολβός"
       }
     ],
     "plural": [
@@ -10173,6 +10624,10 @@
       {
         "locale": "cs",
         "name": "paličky"
+      },
+      {
+        "locale": "el",
+        "name": "βολβοί"
       }
     ],
     "alternates": [
@@ -10275,6 +10730,10 @@
       {
         "locale": "cs",
         "name": "hlávka"
+      },
+      {
+        "locale": "el",
+        "name": "κεφάλι"
       }
     ],
     "plural": [
@@ -10349,6 +10808,10 @@
       {
         "locale": "cs",
         "name": "hlávky"
+      },
+      {
+        "locale": "el",
+        "name": "κεφάλια"
       }
     ],
     "alternates": [
@@ -10460,6 +10923,10 @@
       {
         "locale": "cs",
         "name": "podle chuti"
+      },
+      {
+        "locale": "el",
+        "name": "κατά βούληση"
       }
     ],
     "plural": [
@@ -10534,6 +11001,10 @@
       {
         "locale": "cs",
         "name": "podle chuti"
+      },
+      {
+        "locale": "el",
+        "name": "κατά βούληση"
       }
     ],
     "alternates": [
@@ -10565,7 +11036,9 @@
       "as needed",
       "حسب الرغبة",
       "حسب الذوق",
-      "dle chuti"
+      "dle chuti",
+      "κατά προτίμηση",
+      "όσο θέλετε"
     ]
   },
   "pound": {
@@ -10641,6 +11114,10 @@
       {
         "locale": "cs",
         "name": "lb"
+      },
+      {
+        "locale": "el",
+        "name": "lb"
       }
     ],
     "plural": [
@@ -10715,6 +11192,10 @@
       {
         "locale": "cs",
         "name": "liber"
+      },
+      {
+        "locale": "el",
+        "name": "λίβρες"
       }
     ],
     "alternates": [
@@ -10740,7 +11221,8 @@
       "фунтів",
       "باوند",
       "باوندات",
-      "libry"
+      "libry",
+      "λίβρα"
     ]
   },
   "bar": {
@@ -10816,6 +11298,10 @@
       {
         "locale": "cs",
         "name": "tabulka"
+      },
+      {
+        "locale": "el",
+        "name": "πλάκα"
       }
     ],
     "plural": [
@@ -10890,6 +11376,10 @@
       {
         "locale": "cs",
         "name": "tabulky"
+      },
+      {
+        "locale": "el",
+        "name": "πλάκες"
       }
     ],
     "alternates": [
@@ -10999,6 +11489,10 @@
       {
         "locale": "cs",
         "name": "miska"
+      },
+      {
+        "locale": "el",
+        "name": "μπολ"
       }
     ],
     "plural": [
@@ -11073,6 +11567,10 @@
       {
         "locale": "cs",
         "name": "misky"
+      },
+      {
+        "locale": "el",
+        "name": "μπολ"
       }
     ],
     "alternates": [
@@ -11183,6 +11681,10 @@
       {
         "locale": "cs",
         "name": "vrchovatá lžička"
+      },
+      {
+        "locale": "el",
+        "name": "γεμάτο κ.γ."
       }
     ],
     "plural": [
@@ -11257,6 +11759,10 @@
       {
         "locale": "cs",
         "name": "vrchovaté lžičky"
+      },
+      {
+        "locale": "el",
+        "name": "γεμάτα κουταλάκια του γλυκού"
       }
     ],
     "alternates": [
@@ -11323,7 +11829,8 @@
       "ملعقة صغيرة مكوّمة",
       "vrchovatých lžiček",
       "vrchovatá čajová lžička",
-      "vrchovaté čajové lžičky"
+      "vrchovaté čajové lžičky",
+      "γεμάτο κουταλάκι του γλυκού"
     ]
   },
   "scant_teaspoon": {
@@ -11399,6 +11906,10 @@
       {
         "locale": "cs",
         "name": "necelá lžička"
+      },
+      {
+        "locale": "el",
+        "name": "κοφτό κ.γ."
       }
     ],
     "plural": [
@@ -11473,6 +11984,10 @@
       {
         "locale": "cs",
         "name": "necelé lžičky"
+      },
+      {
+        "locale": "el",
+        "name": "κοφτά κουταλάκια του γλυκού"
       }
     ],
     "alternates": [
@@ -11528,7 +12043,8 @@
       "ملعقة صغيرة ناقصة",
       "necelých lžiček",
       "necelá čajová lžička",
-      "necelé čajové lžičky"
+      "necelé čajové lžičky",
+      "κοφτό κουταλάκι του γλυκού"
     ]
   },
   "pot": {
@@ -11604,6 +12120,10 @@
       {
         "locale": "cs",
         "name": "nádobka"
+      },
+      {
+        "locale": "el",
+        "name": "κατσαρόλα"
       }
     ],
     "plural": [
@@ -11678,6 +12198,10 @@
       {
         "locale": "cs",
         "name": "nádobky"
+      },
+      {
+        "locale": "el",
+        "name": "κατσαρόλες"
       }
     ],
     "alternates": [
@@ -11786,6 +12310,10 @@
       {
         "locale": "cs",
         "name": "kapka"
+      },
+      {
+        "locale": "el",
+        "name": "σταγόνα"
       }
     ],
     "plural": [
@@ -11860,6 +12388,10 @@
       {
         "locale": "cs",
         "name": "kapky"
+      },
+      {
+        "locale": "el",
+        "name": "σταγόνες"
       }
     ],
     "alternates": [
@@ -11980,6 +12512,10 @@
       {
         "locale": "cs",
         "name": "oz"
+      },
+      {
+        "locale": "el",
+        "name": "oz"
       }
     ],
     "plural": [
@@ -12054,6 +12590,10 @@
       {
         "locale": "cs",
         "name": "uncí"
+      },
+      {
+        "locale": "el",
+        "name": "ουγγιές"
       }
     ],
     "alternates": [
@@ -12083,7 +12623,8 @@
       "أونصة",
       "أونصات",
       "unce",
-      "unci"
+      "unci",
+      "ουγγιά"
     ]
   },
   "fluid_ounce": {
@@ -12159,6 +12700,10 @@
       {
         "locale": "cs",
         "name": "fl oz"
+      },
+      {
+        "locale": "el",
+        "name": "fl oz"
       }
     ],
     "plural": [
@@ -12233,6 +12778,10 @@
       {
         "locale": "cs",
         "name": "fl oz"
+      },
+      {
+        "locale": "el",
+        "name": "υγρές ουγγιές"
       }
     ],
     "alternates": [
@@ -12245,7 +12794,8 @@
       "fluid ounce",
       "fluid ounces",
       "fl ounce",
-      "fl ounces"
+      "fl ounces",
+      "υγρή ουγγιά"
     ]
   },
   "milliliter": {
@@ -12321,6 +12871,10 @@
       {
         "locale": "cs",
         "name": "ml"
+      },
+      {
+        "locale": "el",
+        "name": "ml"
       }
     ],
     "plural": [
@@ -12395,6 +12949,10 @@
       {
         "locale": "cs",
         "name": "mililitrů"
+      },
+      {
+        "locale": "el",
+        "name": "χιλιοστόλιτρα"
       }
     ],
     "alternates": [
@@ -12426,7 +12984,8 @@
       "мілілітрів",
       "مل",
       "مليلتر",
-      "ملل"
+      "ملل",
+      "χιλιοστόλιτρο"
     ]
   },
   "liter": {
@@ -12502,6 +13061,10 @@
       {
         "locale": "cs",
         "name": "l"
+      },
+      {
+        "locale": "el",
+        "name": "l"
       }
     ],
     "plural": [
@@ -12576,6 +13139,10 @@
       {
         "locale": "cs",
         "name": "litrů"
+      },
+      {
+        "locale": "el",
+        "name": "λίτρα"
       }
     ],
     "alternates": [
@@ -12608,7 +13175,8 @@
       "ل",
       "لتر",
       "ليتر",
-      "لترات"
+      "لترات",
+      "λίτρο"
     ]
   },
   "centimeter": {
@@ -12684,6 +13252,10 @@
       {
         "locale": "cs",
         "name": "cm"
+      },
+      {
+        "locale": "el",
+        "name": "cm"
       }
     ],
     "plural": [
@@ -12758,6 +13330,10 @@
       {
         "locale": "cs",
         "name": "centimetrů"
+      },
+      {
+        "locale": "el",
+        "name": "εκατοστά"
       }
     ],
     "alternates": [
@@ -12788,7 +13364,8 @@
       "سم",
       "سنتيمتر",
       "centimetr",
-      "centimetry"
+      "centimetry",
+      "εκατοστό"
     ]
   },
   "to_serve": {
@@ -12864,6 +13441,10 @@
       {
         "locale": "cs",
         "name": "k podávání"
+      },
+      {
+        "locale": "el",
+        "name": "για σερβίρισμα"
       }
     ],
     "plural": [
@@ -12938,6 +13519,10 @@
       {
         "locale": "cs",
         "name": "k podávání"
+      },
+      {
+        "locale": "el",
+        "name": "για σερβίρισμα"
       }
     ],
     "alternates": [
@@ -13035,6 +13620,10 @@
       {
         "locale": "cs",
         "name": "na ozdobu"
+      },
+      {
+        "locale": "el",
+        "name": "για γαρνίρισμα"
       }
     ],
     "plural": [
@@ -13109,6 +13698,10 @@
       {
         "locale": "cs",
         "name": "na ozdobu"
+      },
+      {
+        "locale": "el",
+        "name": "για γαρνίρισμα"
       }
     ],
     "alternates": [
@@ -13208,6 +13801,10 @@
       {
         "locale": "cs",
         "name": "volitelné"
+      },
+      {
+        "locale": "el",
+        "name": "προαιρετικά"
       }
     ],
     "plural": [
@@ -13282,6 +13879,10 @@
       {
         "locale": "cs",
         "name": "volitelné"
+      },
+      {
+        "locale": "el",
+        "name": "προαιρετικά"
       }
     ],
     "alternates": [
@@ -13312,7 +13913,8 @@
       "원하는 만큼",
       "اختياري",
       "podle potřeby",
-      "nepovinné"
+      "nepovinné",
+      "προαιρετικό"
     ]
   }
 }
